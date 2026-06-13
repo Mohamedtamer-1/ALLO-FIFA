@@ -1,0 +1,3 @@
+external_id,home_team_external_id,away_team_external_id,kickoff_at,status,home_score,away_score,stage,group_code,round
+m1,bra,arg,2026-06-15T20:00:00.000Z,scheduled,,,group,B,Group B - 1
+m2,usa,mex,2026-06-14T18:00:00.000Z,finished,2,1,group,A,Group A - 1

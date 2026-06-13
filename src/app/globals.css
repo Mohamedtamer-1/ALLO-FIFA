@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 47% 5%;
+    --foreground: 210 40% 98%;
+    --card: 222 47% 8%;
+    --card-foreground: 210 40% 98%;
+    --primary: 160 69% 14%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 215 16% 47%;
+    --accent: 187 100% 50%;
+    --border: 217 33% 17%;
+    --ring: 187 100% 50%;
+  }
+
+  * {
+    @apply border-white/10;
+  }
+
+  body {
+    @apply bg-midnight text-line antialiased;
+    background-image: linear-gradient(
+        rgba(245, 197, 24, 0.02) 1px,
+        transparent 1px
+      ),
+      linear-gradient(90deg, rgba(245, 197, 24, 0.02) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-card/80 backdrop-blur-md border border-white/10;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-trophy to-electric bg-clip-text text-transparent;
+  }
+}
